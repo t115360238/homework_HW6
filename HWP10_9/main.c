@@ -52,6 +52,6 @@ void shuffle(Card * const wDeck){
 
 void deal(const Card * const wDeck){
     for (int i = 0; i <= 51; i++) {
-        printf("%5s of %-8s%s", wDeck[i].face, wDeck[i].suit, (i + 1) % 2 ? "  " : "\n");
+        printf("%5s of %-8s%s", wDeck[i].face, wDeck[i].suit, (i + 1) % 4 ? "  " : "\n");
     }
 }
